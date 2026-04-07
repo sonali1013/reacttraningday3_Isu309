@@ -1,16 +1,15 @@
 import Header from './components/Header/Header';
 
-import './App.css'
 
 function App() {
   const currentYear = new Date().getFullYear();
-
+  const element = <h3>Current Year, {currentYear}!</h3>
   return (
     <>
       <Header />
       <center>
         <h1>My AI Journey Begins</h1>
-        <p>{currentYear}</p>
+        <p>{element}</p>
       </center>
     </>
   )
