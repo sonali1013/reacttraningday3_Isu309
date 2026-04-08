@@ -1,18 +1,26 @@
-import Header from './components/Header/Header';
+import ComponentA from './components/Header/ComponentA';
+import ComponentX from './components/Header/ComponentX';
+import Product from './components/Header/Product';
+import ColorList from './components/Header/ColorList';
+
+
+
 
 
 function App() {
-  const currentYear = new Date().getFullYear();
-  const element = <h3>Current Year, {currentYear}!</h3>
+
   return (
     <>
-      <Header />
-      <center>
-        <h1>My AI Journey Begins</h1>
-        <p>{element}</p>
-      </center>
+     
+ <ComponentX />
+ <ComponentA/>
+ <Product/>
+ <ColorList />
     </>
+   
   )
 }
 
 export default App;
+
+
